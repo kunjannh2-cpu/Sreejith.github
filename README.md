@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Sreejith%20sudheer&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Student%20&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm  Sreejith sudheer </h1>
+<h3 align="center">Student </h3>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=kunjannh2-cpu">
@@ -6,11 +8,11 @@
   </a>
 </p>
 
-<img src="https://i.pinimg.com/originals/eb/7f/0c/eb7f0ccf927c93aeedbb3cf100d6fd29.gif" alt="Banner" width="100%" />
+<img src="https://i.pinimg.com/originals/ad/fc/cd/adfccd6a72515359c1c283f912b67616.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - Hello World!!!
-- I'm currently learning 🧑🏻‍💻!!
+- I'm currently learning 🧑🏻‍💻!;
 
 
 ## 🧠 My Focus Areas
@@ -25,7 +27,7 @@
   <img src="https://streak-stats.demolab.com/?user=kunjannh2-cpu&theme=radical&hide_border=true&cache_seconds=86400" alt="kunjannh2-cpu's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=kunjannh2-cpu&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Sreejith sudheer's GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=kunjannh2-cpu&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt=" Sreejith sudheer 's GitHub Trophies" />
 </p>
 <p align="center">
   <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=kunjannh2-cpu&theme=radical&radius=10" alt="kunjannh2-cpu's Activity Graph" />
@@ -119,7 +121,7 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="mailto:kunjannhhh@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Sreejith sudheer's Email"/></a>
+  <a href="mailto:kunjannhhh@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt=" Sreejith sudheer 's Email"/></a>
 </p>
 
 <p align="center">
@@ -131,3 +133,4 @@
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
 </div>
+
